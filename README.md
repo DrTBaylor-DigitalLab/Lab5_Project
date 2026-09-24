@@ -8,7 +8,7 @@ New Verilog: `parameter`, `localparam`, `always @(*)`, and `case`.
 
 | Item | Points | Due |
 |---|---|---|
-| Prelab 5.1 Quiz | 30 | Thu 9/24, start of your lab section (01: 2:00 PM · 02: 11:00 AM) |
+| Prelab 5.1 Quiz | 30 | Thu 9/24, 11:59 PM |
 | Lab 5: In-lab Instructions (CI) | 80 | Thu 10/1, 11:59 PM |
 | Lab 5: Waveform Screenshots (PDF) | 20 | Thu 10/1, 11:59 PM |
 
